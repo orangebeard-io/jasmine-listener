@@ -1,6 +1,6 @@
 {
   "name": "@orangebeard-io/jasmine-orangebeard-reporter",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "A reporter to send Jasmine output to Orangebeard.io",
   "main": "dist/index.js",
   "files": [
