@@ -36,4 +36,9 @@ module.exports = tseslint.config(
       '@typescript-eslint/no-redeclare': 'off',
     },
   },
+  {
+    files: ['test/**/*.js'],
+    languageOptions: { sourceType: 'commonjs', globals: { ...globals.jasmine } },
+    rules: { '@typescript-eslint/no-require-imports': 'off' },
+  },
 );

@@ -1,0 +1,6 @@
+{
+  "spec_dir": "test",
+  "spec_files": ["*.spec.js"],
+  "helpers": ["support/reportToOrangebeard.js"],
+  "env": { "forbidDuplicateNames": true }
+}

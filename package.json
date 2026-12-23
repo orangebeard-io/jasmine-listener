@@ -12,7 +12,7 @@
     "format:js": "npm run lint -- --fix",
     "format:md": "prettier --write README.md",
     "format": "npm run format:js && npm run format:md",
-    "test": "jasmine -- ./test",
+    "test": "jasmine --config=test/support/jasmine.json",
     "get-version": "echo $npm_package_version",
     "update-version": "release-it --ci --no-git --no-npm.publish",
     "create-changelog": "auto-changelog --template changelog-template.hbs --starting-version v$npm_package_version"
@@ -51,7 +51,7 @@
   },
   "dependencies": {
     "@js-joda/core": "^6.3.2",
-    "@orangebeard-io/javascript-client": "^2.0.12",
+    "@orangebeard-io/javascript-client": "^2.0.14",
     "@types/jasmine": "^7.0.0"
   }
 }
